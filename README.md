@@ -9,6 +9,8 @@ Throughout my career, I’ve continuously refined my technical expertise and pro
 
 I love creating products that make a real impact — constantly learning, evolving, and exploring new technologies to stay ahead in an ever-changing tech landscape.
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=souzajluiz&theme=0)](https://git-wrapped.com/profiles/souzajluiz)
+
 ----
 ## Profile
 
